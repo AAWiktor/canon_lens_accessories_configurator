@@ -244,7 +244,7 @@ body{background:var(--page)}
 .rcard.lens{padding-left:24px;flex:3.6 1 0;min-width:0;flex-direction:row;gap:42px;align-items:stretch}
 .rcard.lens .lim{flex:0 0 40%;display:flex;flex-direction:row;gap:10px;min-width:0;align-self:flex-start}
 .car{position:relative;flex:1;min-width:0;aspect-ratio:1/1;background:#fff;overflow:hidden}
-.car a{display:block;width:100%;height:100%;padding:8px;cursor:pointer}
+.car a{display:block;width:100%;height:100%;padding:24px;cursor:pointer}
 .car img{width:100%;height:100%;object-fit:contain;display:block;mix-blend-mode:multiply;filter:brightness(1.045)}
 .plink:hover{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
 .rcard .badge.your{background:var(--blue-tint);color:var(--blue)}
@@ -263,10 +263,11 @@ body{background:var(--page)}
 .rcard.lens .lbody{flex:1;min-width:0;display:flex;flex-direction:column;gap:10px}
 .rcard.cam{flex:1 1 0;min-width:0}
 .rcard.cam .rim{height:120px}
-.rcard.cam .rt{font-size:15px;line-height:21px}
+.rcard.cam .rt{font-size:21px;line-height:28px}
 .rcard .rim{height:220px;background:#fff;padding:8px;overflow:hidden}
 .rcard .rim img{width:100%;height:100%;object-fit:contain;display:block;mix-blend-mode:multiply;filter:brightness(1.045)}
-.rcard .rt{font-weight:700;font-size:18px;line-height:26px}
+.rcard .rt{font-weight:700;font-size:24px;line-height:32px}
+.res .h-xl,.acc-title .h-xl{font-size:18px;line-height:26px}
 .rcard .rp{font-size:20px;font-weight:700}
 .rcard .res-cta{margin:0}
 .prow{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;margin-top:auto}
@@ -646,7 +647,6 @@ function renderResults(){
             <li>${ck(focalOk)}<span>${focalTxt}</span></li>
             <li>${ck(apOk)}<span>${apTxt} <span class="sub-d">${apDesc}</span></span></li>
           </ul>
-          <p class="rd ldesc">${L.d}</p>
           <div class="prow"><p class="rp">${money(P.price)}</p>${addBtn('lens',lensIn)}</div>
         </div>
       </div>
